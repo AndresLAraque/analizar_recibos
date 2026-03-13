@@ -1,0 +1,16 @@
+Prompt final usado para optimizar la extracción basada en el XML de anotaciones:
+
+"Lee y parsea el archivo CVAT export `annotations.xml`. Para cada elemento `<image>` genera una entrada en JSON cuyo key sea el valor de `name` (por ejemplo `images/0.jpg`). Extrae las cajas (`<box>`) con atributo `label` y el contenido de `<attribute name=\"text\">` y mapea:
+- shop -> campo `shop_name` (texto limpio)
+- item -> append a lista `items` (cada texto tal cual)
+- total -> campo `total_price` como número (float) con punto decimal. Extrae el último número con formato decimal si existe.
+- date_time -> parsear y normalizar a `date` (YYYYMMDD) y `time` (HH:MM:SS). Probar varios formatos conocidos y heurísticos si aplica.
+
+Normalizaciones aplicadas:
+- Quitar símbolos de moneda y comas antes de parsear `total_price`.
+- Si la hora viene en AM/PM, convertir a 24 horas y añadir segundos si faltan.
+- Si la fecha tiene año en 2 dígitos, asumir siglo XXI (20XX).
+
+Entrega un único archivo JSON que consolide todas las imágenes.
+Si faltan campos, dejarlos como `null` o lista vacía para `items`.
+"

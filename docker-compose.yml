@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  extractor:
+    build: .
+    image: analizar_recibos_extractor:latest
+    volumes:
+      - ./:/app:rw
+      - ./data:/app/data:ro
+    working_dir: /app
+    command: ["python", "extract_from_annotations.py"]
+    restart: 'no'

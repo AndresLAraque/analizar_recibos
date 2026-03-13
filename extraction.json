@@ -1,0 +1,338 @@
+{
+  "0.jpg": {
+    "shop_name": "WALMART",
+    "items": [
+      "FRAP 001200010451 F 5.48 N",
+      "BANANAS 000000004011KF 0.41 lb @ 1 lb /0.49 0.20 N"
+    ],
+    "total_price": 5.11,
+    "date": "20100820",
+    "time": "13:12:01"
+  },
+  "1.jpg": {
+    "shop_name": "TRADER JOE'S",
+    "items": [
+      "MINI-PEARL TOMATOES.. 2.49",
+      "PKG SHREDDED MOZZARELLA LITE T 3.99",
+      "EGGS 1 DOZ ORGANIC BROWN. 3.79",
+      "BEANS GARBANZO 0.89",
+      "GROCERY NON TAXABLE 0.98 2@ 0.49",
+      "A-AVOCADOS HASS BAG 4CT 3.99",
+      "SPROUTED CA STYLE 2.99",
+      "BANANAS ORGANIC 0.87 3EA @ 0.29/EA",
+      "CREAMY SALTED PEANUT BUTTER 2.49",
+      "WHL WHT PITA BREAD 1.69",
+      "GROCERY NON TAXABLE 1.38 2 2@ 0.69",
+      "R-CARROTS SHREDDED 10 OZ 1.29",
+      "A-APPLE BAG JAZZ 2 LB 2.99",
+      "A-PEPPER BELL EACH XL RED 0.99",
+      "R-CUCUMBERS PERSIAN 1 LB 1.99",
+      "TOMATOES CRUSHED NO SALT 1.59",
+      "TOMATOES WHOLE NO SALT W/BASIL 1.59",
+      "ORGANIC OLD FASHIONED OATMEAL 2.69"
+    ],
+    "total_price": 38.68,
+    "date": "20140628",
+    "time": "12:34:00"
+  },
+  "10.jpg": {
+    "shop_name": "SPAR",
+    "items": [
+      "SMOKED VIENNAS 500GR 33.99 A",
+      "PEALED PEACHES 400G 82.99 A",
+      "MILKY BAR CHOC 80GR 16.99 A",
+      "LAZENBY WORCESTER SALICE 125ML 17.99 A",
+      "MEDITERRANEAN MIX 1KG 44.99 *",
+      "SPAR COOKING OIL 375ML 14.99 *",
+      "F/L ENGLISH CUCUMB 1'S 12.99 *",
+      "NESTLE AERO 85GR 20.99 A",
+      "CADBURY DAIRY MI 80 GR 16.99 A",
+      "CARRIER BAG 24L 1\"S 0.75 A",
+      "BANANAS LOOSE 17KG 0.596kg @ 15.99 R /kg 9.53 *",
+      "GRAPES MIXED TUB TUB 24.99 *",
+      "TASTIC RICE 500GR 11.99 *",
+      "BLACK CAT SMOOTH 270GR 27.99 A"
+    ],
+    "total_price": 338.16,
+    "date": null,
+    "time": "16:17:00"
+  },
+  "11.jpg": {
+    "shop_name": "WHOLE FOODS MARKET",
+    "items": [
+      "*WT PLUMS BLACK CV 2.15 B",
+      "* CAGE FREE ALL WHIT 3.69 B",
+      "* PL TORTILLA'S 6.99 B",
+      "* BLACK BEANS 1.29 B",
+      "* Frozen Mangoes 16o 2.99 B",
+      "* Whole Strawberries 2.99 B",
+      "* OG LF COTTAGE CHEE 3.49 B",
+      "* MAHI MAHI FILLETS 8.99 B",
+      "* California Harvest 2.69 B"
+    ],
+    "total_price": null,
+    "date": null,
+    "time": null
+  },
+  "12.jpg": {
+    "shop_name": "WALMART",
+    "items": [
+      "TOOTHBRUSH 003500055500 0.96 X",
+      "WOMEN SLIPPE 009725614790 9.86 X",
+      "SW FIGURES 065356920144 6.63 X"
+    ],
+    "total_price": 18.75,
+    "date": "20071020",
+    "time": "13:48:43"
+  },
+  "13.jpg": {
+    "shop_name": "Walmart",
+    "items": [
+      "GIFT CARD 087458604333 50.00 0"
+    ],
+    "total_price": 50.0,
+    "date": "20170811",
+    "time": "19:22:40"
+  },
+  "14.jpg": {
+    "shop_name": "Walmart",
+    "items": [
+      "VFUS ENG POM 005100024543 F 7.48 N",
+      "LINT ROLLER2 005114123488 5.78 X",
+      "DAWN ORIG 003700011045 5.97 X",
+      "EQUATE LINER 068113186503 3.88 X",
+      "5OYD PKGTAPE 007535307841 1.12 X",
+      "5OYD PKGTAPE 007535307841 1.12 X"
+    ],
+    "total_price": 26.6,
+    "date": "20170504",
+    "time": "19:54:18"
+  },
+  "15.jpg": {
+    "shop_name": "Walmart",
+    "items": [
+      "DIABETES 068113131172H 12.58 N"
+    ],
+    "total_price": 12.58,
+    "date": "20160722",
+    "time": "20:53:11"
+  },
+  "16.jpg": {
+    "shop_name": "Walmart",
+    "items": [
+      "ASST 27 063099656595 4.88 X",
+      "CUTIE CAR 063099656644 12.88 X",
+      "6 WING PLATE 020108870398 3.98 P"
+    ],
+    "total_price": 23.19,
+    "date": "20171113",
+    "time": "12:34:04"
+  },
+  "17.jpg": {
+    "shop_name": "Walmart",
+    "items": [
+      "CAMPARI TOM 073447501213 I 2.98 R",
+      "OSCRAN POM 003120027015 F 2.00 R",
+      "BANANAS 000000004011KI 1.75 lb @ 1 lb /0.54 0.95 R",
+      "BEVERAGE 003120002133 F 2.00 R",
+      "STRWBRY CC 076471782200 F 0.96 Y",
+      "INJECTR CLNR 004980710003 8.87 X",
+      "HAND CLEANER 004125100005 1.67 X",
+      "SH NYLON COL 007417024836 2.97 X",
+      "PILLS WHITE 068113113619 F 1.00Y",
+      "AVOCADO 000000004046KI 4 AT 1 FOR 0.44 1.76 R",
+      "HARD SALAMI 020533960343 F 3.43 Y",
+      "44500982114 004450098211 F 3.98 Y",
+      "KFT SINGLES 002100061526 F 3.78 Y"
+    ],
+    "total_price": 38.68,
+    "date": "20170115",
+    "time": "14:26:03"
+  },
+  "18.jpg": {
+    "shop_name": "Walmart",
+    "items": [
+      "GV VEG OIL 007874221000 F 7.82 N",
+      "GREAT VALUE 007874206203 F 2.84 N",
+      "GAIN LFE 003700077007 6.97 X",
+      "GAIN 003700076954 4.94 X",
+      "SNICKER FS 004000050533 F 3.78 X",
+      "SPREADS 002740026499 F 3.46 0",
+      "CRNBRY SAUCE 003120001605 F 1.58 0",
+      "GV 20Z MINI 007874219999 2.97 X",
+      "BATTERIES 001280051783 10.97 X",
+      "HY RSTLEG PM 035497333521H 9.97 N",
+      "GAIN 003700082365 1.97 X",
+      "CHERRIES 004326880002 F 1.78 X",
+      "MIXED CHOC 004000047587 F 13.24 X",
+      "GDBR FS 6PK 003400029305 F 4.76 X",
+      "GV WATER 007874235191 F 0.98 N",
+      "GV WATER 007874235191 F 0.98 N",
+      "GREAT VALUE 007874206203 F 2.84 N",
+      "EGGS 6CT 007874212709 F 0.9 0"
+    ],
+    "total_price": 86.35,
+    "date": "20211031",
+    "time": "10:08:22"
+  },
+  "19.jpg": {
+    "shop_name": "Walmart",
+    "items": [
+      "RED GRAPE 000000004023 KF 2.51 lb @ 1 lb /1.44 3.61 N",
+      "FIBER CHOICE 036926600094 12.94 N",
+      "GRILL COVER 471288396027 14.97 X",
+      "CELERY HEART 003338365301 2.48 N"
+    ],
+    "total_price": 35.05,
+    "date": "20211016",
+    "time": "11:22:45"
+  },
+  "2.jpg": {
+    "shop_name": "Waalmart",
+    "items": [
+      "M ATHLETICS 019104567781 24.97 X",
+      "GV OATMEAL 007874243408 F 1.76 0",
+      "DEXAS 15X20 008429710921 12.97 X",
+      "OT 200Z TUM 081236803115 6.74 X"
+    ],
+    "total_price": 49.9,
+    "date": "20201018",
+    "time": "11:30:46"
+  },
+  "3.jpg": {
+    "shop_name": "Walmart",
+    "items": [
+      "TATER TOTS 001312000026 F 2.96 O",
+      "HARD/PROV/DC 007874219410 F 2.68 0",
+      "STOK LT SWT 004127102774 F 4.42 T",
+      "AVO VERDE 061611206143 F 2.98 N",
+      "APPLE 3 BAG 084747300184 F 6.47 N",
+      "DV RSE OIL M 001111101220 6.94 X",
+      "ACCESSORY 007515161216 0.97 X",
+      "CHEEZE IT 002410053523 F 4.00 0 WAS 4.54 YOU SAVED 0.64",
+      "RITZ 004400088210 F 2.78 N",
+      "GV HNY GRMS 007874207253 F 1.28 N",
+      "PEANUT BUTTR 005150025499 F 5.44 0",
+      "HARD/PROV/DC 007874219410 F 2.68 O",
+      "SNACK BARS 002190848816 F 4.98 T",
+      "HRI CL PEP 003120507000 F 5.88 0",
+      "HRI 12 U SG 003120535000 F 5.88 0",
+      "HRI CL CHS 003120506000 F 5.88-0",
+      "HRI CL CHS 003120506000 F 5.88 0",
+      "HRI CL CHS 003120506000 F 5.88 0",
+      "GV SLIDERS 007874201525 2.98 X",
+      "BAGELS 001376402801 F 4.56 0",
+      "GALE 000000000003K 32.00 T",
+      "BTS DRY BLON 501072452746 6.58 X",
+      "ROLLS 007874219415 F 1.28 0",
+      "EARBUDS 068113100946 4.88 X",
+      "RUFFLES 002840020942 F 250 N",
+      "SC BCN CHDDR 007874202906 F 6.98 0",
+      "ABF THINBRST 022451710972 F 9.72 0",
+      "TR HS FRM 4 002240062190 2.74 X"
+    ],
+    "total_price": 144.02,
+    "date": "20190427",
+    "time": "12:59:46"
+  },
+  "4.jpg": {
+    "shop_name": "Walmart",
+    "items": [
+      "SW HRO FGHTR 063050940732 6.94 T"
+    ],
+    "total_price": 7.43,
+    "date": "20151208",
+    "time": "12:39:26"
+  },
+  "5.jpg": {
+    "shop_name": "WHOLE FOODS MARKET",
+    "items": [
+      "KITL SEA SALT POT CHP $1.29 F",
+      "CHEF PLATE MEAL $10 2 @ $10.00 ea $20.00 F",
+      "BRAIDED BRIOCHE $6.99 F"
+    ],
+    "total_price": 28.28,
+    "date": "20210210",
+    "time": "07:10:00"
+  },
+  "6.JPG": {
+    "shop_name": "MOMI TOY'S CREPERIE",
+    "items": [
+      "1 Woman 0",
+      "1 Mineral Water 13, 000",
+      "2 Ham Cheese 74, 000",
+      "1 Black & White 72, 000",
+      "1 Ice Java Tea 16, 000"
+    ],
+    "total_price": 175.0,
+    "date": null,
+    "time": "16:14:00"
+  },
+  "7.jpg": {
+    "shop_name": "Walmart",
+    "items": [
+      "6 WING PLATE 020108870398 3.98 P",
+      "ASST 27 063099656595 4.88 X",
+      "CUTIE CAR 063099656644 12.88 X"
+    ],
+    "total_price": 23.19,
+    "date": "20171113",
+    "time": "12:34:11"
+  },
+  "8.jpg": {
+    "shop_name": "Costco WHOLESALE",
+    "items": [
+      "E 6333561 KS DICED TOM 6.49 E",
+      "404609 ECO HALF PAN 6.49 A",
+      "E 22101 MONT JACK 2# 4.45 E",
+      "E 263423 CHPD ONION 3.59 E",
+      "E 55992 GRND TURKEY 18.47 E",
+      "E 77053 GRAPE TOMATO 6.29 E",
+      "3 @ 4.29 E 878137 18 CT EGGS 12.87 E",
+      "E 967596 JACKORGSALSA 2.97 E",
+      "E 673919 FF BS BREAST 23.99 E"
+    ],
+    "total_price": 89.13,
+    "date": "20160420",
+    "time": "15:00:00"
+  },
+  "9.jpg": {
+    "shop_name": "WinCo FOODS",
+    "items": [
+      "SUNBEAN BUNS 7763306333 1.98 FS",
+      "EYE RND STK FP 20148200000 8.24 FS",
+      "BEEF FOR STEW 20254300000 10.48 FS",
+      "PORK 1/2 LOIN 20323300000 8.12 FS",
+      "B/BEST S STEAK 4497921020 1.00 FS",
+      "N/YORK TX GRLC 7045900558 2.18 FS",
+      "PORK LOIN CHOP 20337400000 9.91 FS",
+      "CHICKEN WINGS 26840100000 5.39 FS",
+      "PICSWEET BLEND 7056096902 2.68 FS 2 @ 1.34",
+      "PICSWEET GREENS 7056087677 2.56 FS 2 @ 1.28",
+      "WINCO HOMO MILK 7055240600 2.48 FS",
+      "EGGS 7003837280 1.37 FS",
+      "HUNTS MANWICH 2700044212 1.64 FS 2@ .82",
+      "DM SPAG SAUCE 2400052363 .71 FS",
+      "RESERS POT SLD 7111719300 .98 FS",
+      "TURKEY FRANK 4222281210 .88 FS",
+      "CHIKEN WINGS 26840100000 5.48 FS",
+      "KEEB TOWNHOUSE 3010010055 1.98 FS",
+      "L\\D OATMEL CRM 2430004101 1.25 FS",
+      "L/D NUTTY BARS 2430004120 1.25 FS",
+      "EGGO WAFFLE 3800037435 1.96 FS",
+      "THNDRBRD CHIX BR 3737101318 5.98 FS",
+      "DIET LN GRND B 20167400000 10.87 FS",
+      "WINCO NOODLES 7055280303 1.68 FS 2 @ .84",
+      "O/M HAM 4470001903 3.99 FS",
+      "KRFT DELUXE MAC 2100065886 3.64 FS 2 @ 1.82",
+      "LINKS MILD 74295503660 5.78 FS",
+      "DRUMSTICKS 26841800000 9.91 FS",
+      "BAR S MEAT FRNK 1590013401 .88 FS",
+      "WINCO SNDWCH WT 7055200115 .91 FS",
+      "DM PNAPL CHNKY 2400000164 1.96 FS 2 @ .98"
+    ],
+    "total_price": 121.92,
+    "date": "20140908",
+    "time": "11:16:24"
+  }
+}

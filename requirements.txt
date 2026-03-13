@@ -1,0 +1,6 @@
+pytest>=7.0
+streamlit>=1.0
+pillow>=9.0
+pytesseract>=0.3
+opencv-python>=4.5
+#easyocr>=1.6
